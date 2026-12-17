@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVENGERS - Earth's Mightiest Heroes</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #e62429;
+}
+
+.logo {
+    color: #e62429;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e62429;
+}
+
+/* HOME SECTION */
+
+.hero {
+    height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    color: #e62429;
+    text-shadow: 3px 3px 15px black;
+    animation: glow 2s infinite alternate;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 20px;
+}
+
+.btn {
+    padding: 15px 35px;
+    background: #e62429;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #a50000;
+    transform: scale(1.08);
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px red; }
+    to { text-shadow: 0 0 30px red, 0 0 50px orange; }
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 40px;
+    color: #e62429;
+    margin-bottom: 40px;
+}
+
+/* HERO CARDS */
+
+.hero-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #171717;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: .4s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 20px #e62429;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #e62429;
+    font-size: 24px;
+    margin: 18px;
+}
+
+.card p {
+    color: #ccc;
+    padding: 0 15px 20px;
+    line-height: 1.5;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #151515;
+    text-align: center;
+}
+
+.about p {
+    font-size: 19px;
+    line-height: 1.9;
+    color: #ccc;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* MOVIES */
+
+.movies {
+    background: #080808;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.movie {
+    padding: 30px 20px;
+    text-align: center;
+    background: #181818;
+    border-radius: 10px;
+    border-bottom: 4px solid #e62429;
+    transition: .3s;
+}
+
+.movie:hover {
+    transform: scale(1.05);
+}
+
+.movie h3 {
+    color: #e62429;
+    margin-bottom: 15px;
+}
+
+.movie p {
+    color: #ccc;
+}
+
+/* INFINITY STONES */
+
+.stones {
+    background: #151515;
+}
+
+.stone-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.stone {
+    padding: 25px 10px;
+    background: #222;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.stone:hover {
+    transform: translateY(-8px);
+}
+
+.gem {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: auto auto 15px;
+    box-shadow: 0 0 25px currentColor;
+}
+
+.stone h3 {
+    margin-bottom: 8px;
+}
+
+/* THANOS */
+
+.thanos {
+    text-align: center;
+    background: linear-gradient(120deg, #180b27, #090909);
+}
+
+.thanos h2 {
+    font-size: 45px;
+    color: #b18cff;
+    margin-bottom: 20px;
+}
+
+.thanos p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* QUOTE */
+
+.quote {
+    background: #e62429;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.quote h2 {
+    font-size: 32px;
+    font-style: italic;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #151515;
+}
+
+.contact input,
+.contact textarea {
+    width: 80%;
+    max-width: 500px;
+    padding: 15px;
+    margin: 10px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
+
+footer span {
+    color: #e62429;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">AVENGERS</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#heroes">Heroes</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#stones">Stones</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+    <h1>AVENGERS ASSEMBLE</h1>
+    <p>Earth's Mightiest Heroes Are Ready For Battle!</p>
+    <a href="#heroes" class="btn">EXPLORE THE UNIVERSE</a>
+</div>
+
+<!-- HEROES -->
+
+<section id="heroes">
+    <h2 class="heading">MEET THE AVENGERS</h2>
+
+    <div class="hero-container">
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg">
+            <h3>IRON MAN</h3>
+            <p>Tony Stark is a genius inventor who uses his advanced technology to protect the world.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/3bOGNsHlrswhyW79uvIHH1V43JI.jpg">
+            <h3>CAPTAIN AMERICA</h3>
+            <p>Steve Rogers is a brave super soldier who fights for justice and freedom.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/9zDwvsISU8b4p4rL5Z6zY8.jpg">
+            <h3>THOR</h3>
+            <p>The mighty God of Thunder from Asgard, armed with incredible powers.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/2Jw4V7f7u4qg2j5J9z0x.jpg">
+            <h3>HULK</h3>
+            <p>Bruce Banner transforms into a powerful green superhero with incredible strength.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/9X9wKbF0ED8jO5Z6z7Q6x.jpg">
+            <h3>BLACK WIDOW</h3>
+            <p>Natasha Romanoff is a highly skilled spy and an important member of the team.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg">
+            <h3>HAWKEYE</h3>
+            <p>Clint Barton is a master archer with extraordinary accuracy and courage.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <h2 class="heading">ABOUT THE AVENGERS</h2>
+
+    <p>
+        The Avengers are a team of superheroes from the Marvel Universe.
+        They come together to protect Earth from dangerous enemies and
+        powerful threats. Each member has unique abilities, special
+        talents and an incredible personality. From Iron Man's technology
+        to Thor's thunder and Hulk's strength, every hero plays an
+        important role. Together they prove that teamwork can overcome
+        even the greatest challenges.
+    </p>
+</section>
+
+<!-- MOVIES -->
+
+<section class="movies" id="movies">
+    <h2 class="heading">MARVEL MOVIE COLLECTION</h2>
+
+    <div class="movie-container">
+
+        <div class="movie">
+            <h3>THE AVENGERS</h3>
+            <p>2012</p>
+            <p>The original team comes together to save Earth.</p>
+        </div>
+
+        <div class="movie">
+            <h3>AGE OF ULTRON</h3>
+            <p>2015</p>
+            <p>The Avengers face a powerful artificial intelligence.</p>
+        </div>
+
+        <div class="movie">
+            <h3>INFINITY WAR</h3>
+            <p>2018</p>
+            <p>The heroes face the mighty Thanos.</p>
+        </div>
+
+        <div class="movie">
+            <h3>ENDGAME</h3>
+            <p>2019</p>
+            <p>The Avengers make one final stand.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- INFINITY STONES -->
+
+<section class="stones" id="stones">
+    <h2 class="heading">THE SIX INFINITY STONES</h2>
+
+    <div class="stone-container">
+
+        <div class="stone">
+            <div class="gem" style="background:blue;color:blue"></div>
+            <h3>Space Stone</h3>
+            <p>Controls Space</p>
+        </div>
+
+        <div class="stone">
+            <div class="gem" style="background:yellow;color:yellow"></div>
+            <h3>Mind Stone</h3>
+            <p>Controls Mind</p>
+        </div>
+
+        <div class="stone">
+            <div class="gem" style="background:red;color:red"></div>
+            <h3>Reality Stone</h3>
+            <p>Controls Reality</p>
+        </div>
+
+        <div class="stone">
+            <div class="gem" style="background:purple;color:purple"></div>
+            <h3>Power Stone</h3>
+            <p>Controls Power</p>
+        </div>
+
+        <div class="stone">
+            <div class="gem" style="background:green;color:green"></div>
+            <h3>Time Stone</h3>
+            <p>Controls Time</p>
+        </div>
+
+        <div class="stone">
+            <div class="gem" style="background:orange;color:orange"></div>
+            <h3>Soul Stone</h3>
+            <p>Controls Soul</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- THANOS -->
+
+<section class="thanos">
+    <h2>THE MAD TITAN - THANOS</h2>
+
+    <p>
+        Thanos is one of the most powerful villains in the Marvel Universe.
+        He searches for the six Infinity Stones to gain extraordinary power.
+        His mission brings him into conflict with the Avengers and their
+        allies. He becomes one of the biggest challenges the heroes ever face.
+    </p>
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+    <h2>"Whatever It Takes."</h2>
+    <p>- Avengers: Endgame</p>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <h2 class="heading">JOIN THE AVENGERS FAN CLUB</h2>
+
+    <form onsubmit="joinClub(event)">
+        <input type="text" placeholder="Enter Your Name" required>
+        <br>
+        <input type="email" placeholder="Enter Your Email" required>
+        <br>
+        <textarea placeholder="Why do you love the Avengers?"></textarea>
+        <br>
+        <button class="btn" type="submit">JOIN NOW</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 <span>AVENGERS FAN WEBSITE</span></p>
+    <p>Made for Marvel Fans | Earth's Mightiest Heroes</p>
+</footer>
+
+<script>
+function joinClub(event) {
+    event.preventDefault();
+
+    alert("Welcome to the Avengers Fan Club! Avengers Assemble!");
+
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
